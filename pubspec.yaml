@@ -1,0 +1,33 @@
+name: tetris_game
+description: A casual, accessible Tetris game for Android with swipe controls and customizable themes.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  uuid: ^4.3.3        # For unique piece IDs if needed
+  path_provider: ^2.1.2 # Save/load game state
+  shared_preferences: ^2.2.2 # Persistent settings storage
+  audioplayers: ^6.0.0      # Sound effects
+  provider: ^6.1.1          # State management for themes
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21 # flutter_launcher_icons requires this to be at least 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png

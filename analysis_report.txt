@@ -1,0 +1,15 @@
+Analyzing tetris-game...                                        
+
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\game_screen.dart:237:48 - use_build_context_synchronously
+   info - Use 'const' with the constructor to improve performance - lib\screens\leaderboard_screen.dart:43:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\leaderboard_screen.dart:46:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\settings_screen.dart:29:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\settings_screen.dart:79:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\settings_screen.dart:120:11 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\board_widget.dart:40:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\board_widget.dart:88:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\board_widget.dart:95:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\tetris_block.dart:21:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\tetris_block.dart:24:31 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\tetris_block.dart:29:33 - deprecated_member_use
+
